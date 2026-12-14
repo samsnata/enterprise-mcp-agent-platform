@@ -1,5 +1,8 @@
 # Enterprise MCP | Agent Authorization Gateway
 
+![enterprise-mcp-agent-platform portfolio hero graphic](docs/hero.svg)
+
+
 **A secure authorization boundary for enterprise tool-using agents, with tenant isolation, allowlists, approvals and idempotent writes.**
 
 ![Enterprise MCP | Agent Authorization Gateway — architecture overview](docs/overview.svg)

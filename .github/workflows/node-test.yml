@@ -1,0 +1,24 @@
+name: Node.js baseline tests
+on:
+  push:
+    paths:
+      - 'node/**'
+      - '.github/workflows/node-test.yml'
+  pull_request:
+    paths:
+      - 'node/**'
+      - '.github/workflows/node-test.yml'
+permissions:
+  contents: read
+jobs:
+  node-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Test ESM baseline
+        working-directory: node
+        run: npm test
